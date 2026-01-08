@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Thẻ Sinh Viên</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #ddd;
+            padding: 14px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header .logo {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        header nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        header nav a:hover {
+            color: #007bff;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #555;
+            margin-bottom: 40px;
+        }
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: #ffffff;
+            width: 320px;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: left;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .card h3 {
+            margin: 10px 0;
+        }
+        .card p {
+            margin: 6px 0;
+            color: #444;
+            font-size: 15px;
+        }
+        .btn {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #007bff;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        footer {
+            margin-top: 60px;
+            background-color: #ffffff;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            padding: 15px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">BaiTap1</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Privacy</a>
+    </nav>
+</header>
+<div class="container">
+    <h1>Xin chào tôi là Ôn Thành Duy Khang</h1>
+    <p class="subtitle">Website hiển thị thông tin thẻ sinh viên</p>
+    <div class="cards">
+        <div class="card">
+            <img src="the-sinh-vien.jpg" alt="Thẻ sinh viên">
+            <h3>Thẻ Sinh Viên</h3>
+            <p><b>Họ tên:</b> Ôn Thành Duy Khang</p>
+            <p><b>MSSV:</b> 1350070032</p>
+            <p><b>Ngày sinh:</b> 11/04/2006</p>
+            <p><b>Khoa:</b> Hệ thống thông tin</p>
+            <p><b>Lớp:</b> 13_ĐH_HTTT2</p>
+            <p><b>Niên khóa:</b> 2024 – 2028</p>
+            <a class="btn" href="#">Xem chi tiết</a>
+        </div>
+    </div>
+</div>
+<footer>
+    © 2025 - BaiTap1 - Privacy
+</footer>
+</body>
+</html>
